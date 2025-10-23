@@ -40,5 +40,4 @@ public class AlunoController {
 	public Long deletarAluno(@RequestBody Aluno aluno) {
 		return alunoService.deletarAluno(aluno);
 	}
-
 }
